@@ -14,12 +14,10 @@
 
 ## Gallery
 
-| Side view | Test setup |
-|:---:|:---:|
-| <img src="prototype-side.jpg" width="400"> | <img src="prototype-top.jpg" width="400"> |
-| **Handwritten schematic** | **Theory vs. measurement** |
-| <img src="schematic-handwritten.png" width="300"> | <img src="transfer-curve.png" width="400"> |
 
+| Handwritten schematic | Theory vs. measurement |
+|:---:|:---:|
+| <img src="schematic-handwritten.png" width="300"> | <img src="transfer-curve.png" width="400"> |
 ## Overview
 
 A discrete BJT circuit that squares a current in the analog domain, with no microcontroller or digital multiplier. It uses the exponential V<sub>BE</sub>–I<sub>C</sub> relationship of transistors: around a translinear loop, I1 · I2 = I3 · I4. With I1 = I2 = Iin and I3 = Iref, the output is Iin² / Iref.
