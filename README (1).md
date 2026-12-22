@@ -34,9 +34,12 @@ A discrete BJT circuit that squares a current in the analog domain, with no micr
 
 ## Hardware
 
-Perfboard build with TO-92 transistors, two potentiometers, a 9 V supply and a DT830D multimeter.
-
-<p align="center"><img src="prototype-top.jpg" alt="Test setup" width="800"></p>
+| Component | Quantity |
+|---|---|
+| BC547B NPN transistors | 6 |
+| 10 kΩ potentiometers | 2 |
+| Perfboard | 1 |
+| Power supply | 5 V DC |
 
 ## Results
 
